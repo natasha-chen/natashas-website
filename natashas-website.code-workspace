@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../matcha-site/app"
+		},
+		{
+			"path": "../matcha-site/components"
+		},
+		{
+			"path": "../matcha-site/lib"
+		}
+	],
+	"settings": {}
+}
